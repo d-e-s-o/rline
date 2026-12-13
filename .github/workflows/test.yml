@@ -89,7 +89,7 @@ jobs:
     - name: Enable debug symbols
       run: |
           # to get the symbolizer for debug symbol resolution
-          sudo apt-get install --yes --no-install-recommends llvm-14
+          sudo apt-get install --yes --no-install-recommends llvm
           # to fix buggy leak analyzer:
           # https://github.com/japaric/rust-san#unrealiable-leaksanitizer
           sed -i '/\[features\]/i [profile.dev]' Cargo.toml
